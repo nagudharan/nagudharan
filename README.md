@@ -7,6 +7,8 @@ I built [Markdown Tools Online](https://markdowntoolsonline.com) - a free, no-si
 ## 🔧 Featured Projects
 - [markdown-tools-online-resources](https://github.com/nagudharan/markdown-tools-online-resources) - Free Markdown templates, examples, and workflows
 - [Markdown Tools Online](https://markdowntoolsonline.com) - 17 free document conversion tools
+- [Markdown to PDF converter](https://markdowntoolsonline.com/markdown-to-pdf) - Free online Markdown to PDF with page breaks, table of contents, margins and page numbers
+- [md-table-cli](https://github.com/nagudharan/md-table-cli) - CLI to turn CSV/TSV/JSON into Markdown tables and format tables in Markdown files
 
 ## 📝 Latest Blog Posts
 - [Convert Markdown to PDF Without Pandoc](https://dev.to/hainahoo/convert-markdown-to-pdf-docx-html-and-slides-without-setting-up-pandoc-e15)
